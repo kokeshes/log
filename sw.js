@@ -1,6 +1,6 @@
 /* sw.js — MINIMUM SAFE PWA */
 
-const CACHE_NAME = "wired-min-v4";
+const CACHE_NAME = "wired-min-v5";
 
 const ASSETS = [
   "./",
