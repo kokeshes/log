@@ -74,6 +74,13 @@ function showToast(msg) {
    BOOT
 ======================= */
 (function bootSequence() {
+  // iOS: use media playback even in Silent Mode.
+  try {
+    if (navigator.audioSession) {
+      navigator.audioSession.type = "playback";
+    }
+  } catch {}
+
   try {
     window.WiredAudio?.bootSound?.();
   } catch {}
